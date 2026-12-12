@@ -1,5 +1,5 @@
-"use strict";var u=function(a,r){return function(){try{return r||a((r={exports:{}}).exports,r),r.exports}catch(e){throw (r=0, e)}};};var t=u(function(x,i){
-var n=require('@stdlib/ndarray-base-numel-dimension/dist'),s=require('@stdlib/ndarray-base-stride/dist'),v=require('@stdlib/ndarray-base-offset/dist'),q=require('@stdlib/ndarray-base-data-buffer/dist'),d=require('@stdlib/blas-ext-base-dapx/dist').ndarray,c=require('@stdlib/ndarray-base-ndarraylike2scalar/dist');function l(a){var r,e;return e=a[0],r=c(a[1]),d(n(e,0),r,q(e),s(e,0),v(e)),e}i.exports=l
-});var o=t();module.exports=o;
+"use strict";var n=function(a,r){return function(){try{return r||a((r={exports:{}}).exports,r),r.exports}catch(e){throw (r=0, e)}};};var u=n(function(y,t){
+var s=require('@stdlib/ndarray-base-numel-dimension/dist'),q=require('@stdlib/ndarray-base-stride/dist'),d=require('@stdlib/ndarray-base-offset/dist'),o=require('@stdlib/ndarray-base-data-buffer/dist'),p=require('@stdlib/blas-ext-base-dapx/dist').ndarray,l=require('@stdlib/ndarray-base-ndarraylike2scalar/dist');function m(a){var r,e;return e=a[0],r=l(a[1]),p(s(e,0),r,o(e),q(e,0),d(e)),e}t.exports=m
+});var x=require("path").join,c=require('@stdlib/utils-try-require/dist'),f=require('@stdlib/assert-is-error/dist'),g=u(),i,v=c(x(__dirname,"./native.js"));f(v)?i=g:i=v;module.exports=i;
 /** @license Apache-2.0 */
 //# sourceMappingURL=index.js.map
